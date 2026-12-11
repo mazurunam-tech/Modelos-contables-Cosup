@@ -698,7 +698,7 @@ h1
 	{mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
-	mso-style-link:"Título 1 Car";
+	mso-style-link:"TÃ­tulo 1 Car";
 	mso-style-next:Normal;
 	margin-top:18.0pt;
 	margin-right:0cm;
@@ -729,7 +729,7 @@ h2
 	{mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"Título 2 Car";
+	mso-style-link:"TÃ­tulo 2 Car";
 	mso-style-next:Normal;
 	margin-top:8.0pt;
 	margin-right:0cm;
@@ -760,7 +760,7 @@ h3
 	{mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"Título 3 Car";
+	mso-style-link:"TÃ­tulo 3 Car";
 	mso-style-next:Normal;
 	margin-top:8.0pt;
 	margin-right:0cm;
@@ -791,7 +791,7 @@ h4
 	{mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"Título 4 Car";
+	mso-style-link:"TÃ­tulo 4 Car";
 	mso-style-next:Normal;
 	margin-top:4.0pt;
 	margin-right:0cm;
@@ -823,7 +823,7 @@ h5
 	{mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"Título 5 Car";
+	mso-style-link:"TÃ­tulo 5 Car";
 	mso-style-next:Normal;
 	margin-top:4.0pt;
 	margin-right:0cm;
@@ -854,7 +854,7 @@ h6
 	{mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"Título 6 Car";
+	mso-style-link:"TÃ­tulo 6 Car";
 	mso-style-next:Normal;
 	margin-top:2.0pt;
 	margin-right:0cm;
@@ -886,7 +886,7 @@ p.MsoHeading7, li.MsoHeading7, div.MsoHeading7
 	{mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"Título 7 Car";
+	mso-style-link:"TÃ­tulo 7 Car";
 	mso-style-next:Normal;
 	margin-top:2.0pt;
 	margin-right:0cm;
@@ -916,7 +916,7 @@ p.MsoHeading8, li.MsoHeading8, div.MsoHeading8
 	{mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"Título 8 Car";
+	mso-style-link:"TÃ­tulo 8 Car";
 	mso-style-next:Normal;
 	margin:0cm;
 	line-height:115%;
@@ -944,7 +944,7 @@ p.MsoHeading9, li.MsoHeading9, div.MsoHeading9
 	{mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-qformat:yes;
-	mso-style-link:"Título 9 Car";
+	mso-style-link:"TÃ­tulo 9 Car";
 	mso-style-next:Normal;
 	margin:0cm;
 	line-height:115%;
@@ -971,7 +971,7 @@ p.MsoTitle, li.MsoTitle, div.MsoTitle
 	{mso-style-priority:10;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
-	mso-style-link:"Título Car";
+	mso-style-link:"TÃ­tulo Car";
 	mso-style-next:Normal;
 	margin-top:0cm;
 	margin-right:0cm;
@@ -997,7 +997,7 @@ p.MsoTitleCxSpFirst, li.MsoTitleCxSpFirst, div.MsoTitleCxSpFirst
 	{mso-style-priority:10;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
-	mso-style-link:"Título Car";
+	mso-style-link:"TÃ­tulo Car";
 	mso-style-next:Normal;
 	mso-style-type:export-only;
 	margin:0cm;
@@ -1021,7 +1021,7 @@ p.MsoTitleCxSpMiddle, li.MsoTitleCxSpMiddle, div.MsoTitleCxSpMiddle
 	{mso-style-priority:10;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
-	mso-style-link:"Título Car";
+	mso-style-link:"TÃ­tulo Car";
 	mso-style-next:Normal;
 	mso-style-type:export-only;
 	margin:0cm;
@@ -1045,7 +1045,7 @@ p.MsoTitleCxSpLast, li.MsoTitleCxSpLast, div.MsoTitleCxSpLast
 	{mso-style-priority:10;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
-	mso-style-link:"Título Car";
+	mso-style-link:"TÃ­tulo Car";
 	mso-style-next:Normal;
 	mso-style-type:export-only;
 	margin-top:0cm;
@@ -1072,7 +1072,7 @@ p.MsoSubtitle, li.MsoSubtitle, div.MsoSubtitle
 	{mso-style-priority:11;
 	mso-style-unhide:no;
 	mso-style-qformat:yes;
-	mso-style-link:"Subtítulo Car";
+	mso-style-link:"SubtÃ­tulo Car";
 	mso-style-next:Normal;
 	margin-top:0cm;
 	margin-right:0cm;
@@ -1284,11 +1284,11 @@ span.MsoIntenseReference
 	letter-spacing:.25pt;
 	font-weight:bold;}
 span.Ttulo1Car
-	{mso-style-name:"Título 1 Car";
+	{mso-style-name:"TÃ­tulo 1 Car";
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"Título 1";
+	mso-style-link:"TÃ­tulo 1";
 	mso-ansi-font-size:20.0pt;
 	mso-bidi-font-size:20.0pt;
 	font-family:"Aptos Display",sans-serif;
@@ -1304,12 +1304,12 @@ span.Ttulo1Car
 	mso-themecolor:accent1;
 	mso-themeshade:191;}
 span.Ttulo2Car
-	{mso-style-name:"Título 2 Car";
+	{mso-style-name:"TÃ­tulo 2 Car";
 	mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"Título 2";
+	mso-style-link:"TÃ­tulo 2";
 	mso-ansi-font-size:16.0pt;
 	mso-bidi-font-size:16.0pt;
 	font-family:"Aptos Display",sans-serif;
@@ -1325,12 +1325,12 @@ span.Ttulo2Car
 	mso-themecolor:accent1;
 	mso-themeshade:191;}
 span.Ttulo3Car
-	{mso-style-name:"Título 3 Car";
+	{mso-style-name:"TÃ­tulo 3 Car";
 	mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"Título 3";
+	mso-style-link:"TÃ­tulo 3";
 	mso-ansi-font-size:14.0pt;
 	mso-bidi-font-size:14.0pt;
 	font-family:"Times New Roman",serif;
@@ -1342,12 +1342,12 @@ span.Ttulo3Car
 	mso-themecolor:accent1;
 	mso-themeshade:191;}
 span.Ttulo4Car
-	{mso-style-name:"Título 4 Car";
+	{mso-style-name:"TÃ­tulo 4 Car";
 	mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"Título 4";
+	mso-style-link:"TÃ­tulo 4";
 	font-family:"Times New Roman",serif;
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-theme-font:major-fareast;
@@ -1358,12 +1358,12 @@ span.Ttulo4Car
 	mso-themeshade:191;
 	font-style:italic;}
 span.Ttulo5Car
-	{mso-style-name:"Título 5 Car";
+	{mso-style-name:"TÃ­tulo 5 Car";
 	mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"Título 5";
+	mso-style-link:"TÃ­tulo 5";
 	font-family:"Times New Roman",serif;
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-theme-font:major-fareast;
@@ -1373,12 +1373,12 @@ span.Ttulo5Car
 	mso-themecolor:accent1;
 	mso-themeshade:191;}
 span.Ttulo6Car
-	{mso-style-name:"Título 6 Car";
+	{mso-style-name:"TÃ­tulo 6 Car";
 	mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"Título 6";
+	mso-style-link:"TÃ­tulo 6";
 	font-family:"Times New Roman",serif;
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-theme-font:major-fareast;
@@ -1389,12 +1389,12 @@ span.Ttulo6Car
 	mso-themetint:166;
 	font-style:italic;}
 span.Ttulo7Car
-	{mso-style-name:"Título 7 Car";
+	{mso-style-name:"TÃ­tulo 7 Car";
 	mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"Título 7";
+	mso-style-link:"TÃ­tulo 7";
 	font-family:"Times New Roman",serif;
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-theme-font:major-fareast;
@@ -1404,12 +1404,12 @@ span.Ttulo7Car
 	mso-themecolor:text1;
 	mso-themetint:166;}
 span.Ttulo8Car
-	{mso-style-name:"Título 8 Car";
+	{mso-style-name:"TÃ­tulo 8 Car";
 	mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"Título 8";
+	mso-style-link:"TÃ­tulo 8";
 	font-family:"Times New Roman",serif;
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-theme-font:major-fareast;
@@ -1420,12 +1420,12 @@ span.Ttulo8Car
 	mso-themetint:216;
 	font-style:italic;}
 span.Ttulo9Car
-	{mso-style-name:"Título 9 Car";
+	{mso-style-name:"TÃ­tulo 9 Car";
 	mso-style-noshow:yes;
 	mso-style-priority:9;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"Título 9";
+	mso-style-link:"TÃ­tulo 9";
 	font-family:"Times New Roman",serif;
 	mso-fareast-font-family:"Times New Roman";
 	mso-fareast-theme-font:major-fareast;
@@ -1435,11 +1435,11 @@ span.Ttulo9Car
 	mso-themecolor:text1;
 	mso-themetint:216;}
 span.TtuloCar
-	{mso-style-name:"Título Car";
+	{mso-style-name:"TÃ­tulo Car";
 	mso-style-priority:10;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:Título;
+	mso-style-link:TÃ­tulo;
 	mso-ansi-font-size:28.0pt;
 	mso-bidi-font-size:28.0pt;
 	font-family:"Aptos Display",sans-serif;
@@ -1454,11 +1454,11 @@ span.TtuloCar
 	letter-spacing:-.5pt;
 	mso-font-kerning:14.0pt;}
 span.SubttuloCar
-	{mso-style-name:"Subtítulo Car";
+	{mso-style-name:"SubtÃ­tulo Car";
 	mso-style-priority:11;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:Subtítulo;
+	mso-style-link:SubtÃ­tulo;
 	mso-ansi-font-size:14.0pt;
 	mso-bidi-font-size:14.0pt;
 	font-family:"Times New Roman",serif;
@@ -1567,7 +1567,7 @@ class=SpellE>html</span> <span class=SpellE>lang</span>=&quot;es&quot;&gt;
 &lt;meta <span class=SpellE>name</span>=&quot;<span class=SpellE>viewport</span>&quot;
 <span class=SpellE>content</span>=&quot;<span class=SpellE>width</span>=<span
 class=SpellE>device-width</span>, <span class=SpellE>initial-scale</span>=1.0&quot;
-/&gt; &lt;<span class=SpellE>title</span>&gt;Simulador de Modelos Contables —
+/&gt; &lt;<span class=SpellE>title</span>&gt;Simulador de Modelos Contables Â—
 Contabilidad Superior&lt;/<span class=SpellE>title</span>&gt; &lt;<span
 class=SpellE>style</span>&gt; :<span class=SpellE>root</span> { --<span
 class=SpellE>bg</span>: #f4f6f9; --<span class=SpellE>surface</span>: #ffffff;
@@ -1581,13 +1581,13 @@ class=SpellE>radius</span>: 10px; }<o:p></o:p></p>
 
 <p class=MsoNormal>* {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>box-<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>box-<span
 class=SpellE>sizing</span>: <span class=SpellE>border</span>-box;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>:
 0;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>padding</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>padding</span>:
 0;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -1596,23 +1596,23 @@ class=SpellE>sizing</span>: <span class=SpellE>border</span>-box;<o:p></o:p></p>
 
 <p class=MsoNormal><span class=SpellE>body</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-family</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-family</span>:
 -<span class=SpellE>apple-system</span>, <span class=SpellE>BlinkMacSystemFont</span>,
 &quot;Segoe UI&quot;, <span class=SpellE>Roboto</span>, <span class=SpellE>Helvetica</span>,
 Arial, <span class=SpellE>sans-serif</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>-color:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>-color:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>bg</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>color: <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>color: <span
 class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>text</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>line-<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>line-<span
 class=SpellE>height</span>: 1.5;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>padding</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>padding</span>:
 20px;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -1621,10 +1621,10 @@ class=SpellE>height</span>: 1.5;<o:p></o:p></p>
 
 <p class=MsoNormal>.container {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>max-width</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>max-width</span>:
 1120px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>:
 0 auto;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -1633,23 +1633,23 @@ class=SpellE>height</span>: 1.5;<o:p></o:p></p>
 
 <p class=MsoNormal><span class=SpellE>header</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>primary</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>color: #ffffff;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>color: #ffffff;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>padding</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>padding</span>:
 22px 28px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border-radius</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border-radius</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>radius</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>-bottom:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>-bottom:
 20px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>box-<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>box-<span
 class=SpellE>shadow</span>: 0 2px 8px <span class=SpellE><span class=GramE>rgba</span></span><span
 class=GramE>(</span>0, 0, 0, 0.08);<o:p></o:p></p>
 
@@ -1659,13 +1659,13 @@ class=GramE>(</span>0, 0, 0, 0.08);<o:p></o:p></p>
 
 <p class=MsoNormal><span class=SpellE>header</span> h1 {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-size</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-size</span>:
 1.5rem;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-weight</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-weight</span>:
 700;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>-bottom:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>-bottom:
 4px;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -1674,10 +1674,10 @@ class=GramE>(</span>0, 0, 0, 0.08);<o:p></o:p></p>
 
 <p class=MsoNormal><span class=SpellE>header</span> p {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-size</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-size</span>:
 0.92rem;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>opacity</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>opacity</span>:
 0.9;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -1687,39 +1687,39 @@ class=GramE>(</span>0, 0, 0, 0.08);<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>context</span></span>-bar
 {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>surface</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border</span>:
 1px <span class=SpellE>solid</span> <span class=SpellE><span class=GramE>var</span></span><span
 class=GramE>(</span>--<span class=SpellE>border</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border-left</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border-left</span>:
 5px <span class=SpellE>solid</span> <span class=SpellE><span class=GramE>var</span></span><span
 class=GramE>(</span>--<span class=SpellE>accent</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border-radius</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border-radius</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>radius</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>padding</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>padding</span>:
 16px 20px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>-bottom:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>-bottom:
 20px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>display</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>display</span>:
 <span class=SpellE>grid</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>grid-template-columns</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>grid-template-columns</span>:
 <span class=SpellE><span class=GramE>repeat</span></span><span class=GramE>(</span><span
 class=SpellE>auto-fit</span>, <span class=SpellE><span class=GramE>minmax</span></span><span
 class=GramE>(</span>210px, 1fr));<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>gap: 12px;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>gap: 12px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-size</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-size</span>:
 0.9rem;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -1729,20 +1729,20 @@ class=GramE>(</span>210px, 1fr));<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>context</span></span><span
 class=SpellE>-item</span> <span class=SpellE>strong</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>display</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>display</span>:
 block;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>color: <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>color: <span
 class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>primary</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-size</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-size</span>:
 0.8rem;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>text-transform</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>text-transform</span>:
 <span class=SpellE>uppercase</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>letter-spacing</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>letter-spacing</span>:
 0.03em;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -1752,15 +1752,15 @@ class=SpellE>primary</span>);<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>grid</span></span><span
 class=SpellE>-main</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>display</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>display</span>:
 <span class=SpellE>grid</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>grid-template-columns</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>grid-template-columns</span>:
 340px 1fr;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>gap: 20px;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>gap: 20px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>align-items</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>align-items</span>:
 <span class=SpellE>start</span>;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -1769,13 +1769,13 @@ class=SpellE>-main</span> {<o:p></o:p></p>
 
 <p class=MsoNormal>@media (<span class=SpellE>max-width</span>: 860px) {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=GramE>.<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=GramE>.<span
 class=SpellE>grid</span></span><span class=SpellE>-main</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>grid-template-columns</span>: 1fr;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>}<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>}<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
 
@@ -1783,22 +1783,22 @@ class=SpellE>grid-template-columns</span>: 1fr;<o:p></o:p></p>
 
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>card</span></span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>surface</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border</span>:
 1px <span class=SpellE>solid</span> <span class=SpellE><span class=GramE>var</span></span><span
 class=GramE>(</span>--<span class=SpellE>border</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border-radius</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border-radius</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>radius</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>padding</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>padding</span>:
 20px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>box-<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>box-<span
 class=SpellE>shadow</span>: 0 1px 4px <span class=SpellE><span class=GramE>rgba</span></span><span
 class=GramE>(</span>0, 0, 0, 0.04);<o:p></o:p></p>
 
@@ -1809,20 +1809,20 @@ class=GramE>(</span>0, 0, 0, 0.04);<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>card</span></span> h2
 {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-size</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-size</span>:
 1.08rem;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>color: <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>color: <span
 class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>primary</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>-bottom:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>-bottom:
 14px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>padding</span>-bottom:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>padding</span>-bottom:
 8px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border</span>-bottom:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border</span>-bottom:
 1px <span class=SpellE>solid</span> <span class=SpellE><span class=GramE>var</span></span><span
 class=GramE>(</span>--<span class=SpellE>border</span>);<o:p></o:p></p>
 
@@ -1833,7 +1833,7 @@ class=GramE>(</span>--<span class=SpellE>border</span>);<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.control</span>-<span class=SpellE>group</span>
 {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>-bottom:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>-bottom:
 18px;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -1843,19 +1843,19 @@ class=GramE>(</span>--<span class=SpellE>border</span>);<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.control</span>-<span class=SpellE>group</span>
 <span class=SpellE>label</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>display</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>display</span>:
 block;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-weight</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-weight</span>:
 600;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-size</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-size</span>:
 0.92rem;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>-bottom:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>-bottom:
 8px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>color: <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>color: <span
 class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>primary</span>);<o:p></o:p></p>
 
@@ -1866,27 +1866,27 @@ class=SpellE>primary</span>);<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>segmented</span></span>
 {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>display</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>display</span>:
 <span class=SpellE>grid</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>grid-template-columns</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>grid-template-columns</span>:
 1fr <span class=SpellE>1fr</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>bg</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>padding</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>padding</span>:
 4px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border-radius</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border-radius</span>:
 8px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border</span>:
 1px <span class=SpellE>solid</span> <span class=SpellE><span class=GramE>var</span></span><span
 class=GramE>(</span>--<span class=SpellE>border</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>gap: 4px;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>gap: 4px;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
 
@@ -1895,31 +1895,31 @@ class=GramE>(</span>--<span class=SpellE>border</span>);<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>segmented</span></span>
 <span class=SpellE>button</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border</span>:
 <span class=SpellE>none</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>:
 <span class=SpellE>transparent</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>padding</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>padding</span>:
 9px 10px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-size</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-size</span>:
 0.86rem;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-weight</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-weight</span>:
 600;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>color: <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>color: <span
 class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>text-muted</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border-radius</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border-radius</span>:
 6px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>cursor: pointer;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>cursor: pointer;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>transition</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>transition</span>:
 <span class=SpellE>all</span> 0.15s <span class=SpellE>ease</span>;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -1929,13 +1929,13 @@ class=SpellE>text-muted</span>);<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>segmented</span></span>
 <span class=SpellE><span class=GramE>button.active</span></span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>primary</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>color: #ffffff;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>color: #ffffff;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>box-<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>box-<span
 class=SpellE>shadow</span>: 0 1px 3px <span class=SpellE><span class=GramE>rgba</span></span><span
 class=GramE>(</span>0, 0, 0, 0.15);<o:p></o:p></p>
 
@@ -1947,11 +1947,11 @@ class=GramE>(</span>0, 0, 0, 0.15);<o:p></o:p></p>
 <span class=SpellE><span class=GramE>button:hover</span>:not</span><span
 class=GramE>(.active</span>) {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>primary</span>-light);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>color: <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>color: <span
 class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>primary</span>);<o:p></o:p></p>
 
@@ -1962,23 +1962,23 @@ class=SpellE>primary</span>);<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>model</span></span><span
 class=SpellE>-badge</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>primary</span>-light);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border</span>:
 1px <span class=SpellE>solid</span> #c3d4ea;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border-radius</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border-radius</span>:
 8px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>padding</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>padding</span>:
 12px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>-top:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>-top:
 10px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-size</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-size</span>:
 0.88rem;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -1988,17 +1988,17 @@ class=SpellE>primary</span>-light);<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>model</span></span><span
 class=SpellE>-badge</span> <span class=SpellE>span</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>display</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>display</span>:
 block;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-weight</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-weight</span>:
 700;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>color: <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>color: <span
 class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>primary</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>-bottom:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>-bottom:
 3px;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2008,15 +2008,15 @@ class=SpellE>primary</span>);<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>results</span></span><span
 class=SpellE>-grid</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>display</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>display</span>:
 <span class=SpellE>grid</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>grid-template-columns</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>grid-template-columns</span>:
 1fr <span class=SpellE>1fr</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>gap: 16px;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>gap: 16px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>-bottom:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>-bottom:
 20px;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2025,13 +2025,13 @@ class=SpellE>-grid</span> {<o:p></o:p></p>
 
 <p class=MsoNormal>@media (<span class=SpellE>max-width</span>: 640px) {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=GramE>.<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=GramE>.<span
 class=SpellE>results</span></span><span class=SpellE>-grid</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>grid-template-columns</span>: 1fr;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>}<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>}<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
 
@@ -2039,13 +2039,13 @@ class=SpellE>grid-template-columns</span>: 1fr;<o:p></o:p></p>
 
 <p class=MsoNormal>table {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>width</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>width</span>:
 100%;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border-collapse</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border-collapse</span>:
 <span class=SpellE>collapse</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-size</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-size</span>:
 0.9rem;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2054,10 +2054,10 @@ class=SpellE>grid-template-columns</span>: 1fr;<o:p></o:p></p>
 
 <p class=MsoNormal><span class=SpellE>th</span>, <span class=SpellE>td</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>padding</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>padding</span>:
 8px 6px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border</span>-bottom:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border</span>-bottom:
 1px <span class=SpellE>solid</span> #edf2f7;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2066,20 +2066,20 @@ class=SpellE>grid-template-columns</span>: 1fr;<o:p></o:p></p>
 
 <p class=MsoNormal><span class=SpellE>th</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>text-align</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>text-align</span>:
 <span class=SpellE>left</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'> </span><span
-style='mso-spacerun:yes'> </span>color: <span class=SpellE><span class=GramE>var</span></span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â </span><span
+style='mso-spacerun:yes'>Â </span>color: <span class=SpellE><span class=GramE>var</span></span><span
 class=GramE>(</span>--<span class=SpellE>text-muted</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-weight</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-weight</span>:
 600;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-size</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-size</span>:
 0.8rem;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>text-transform</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>text-transform</span>:
 <span class=SpellE>uppercase</span>;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2088,13 +2088,13 @@ class=GramE>(</span>--<span class=SpellE>text-muted</span>);<o:p></o:p></p>
 
 <p class=MsoNormal><span class=SpellE>td.num</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>text-align</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>text-align</span>:
 <span class=SpellE>right</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-variant-numeric</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-variant-numeric</span>:
 tabular-<span class=SpellE>nums</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-weight</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-weight</span>:
 500;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2104,14 +2104,14 @@ tabular-<span class=SpellE>nums</span>;<o:p></o:p></p>
 <p class=MsoNormal><span class=SpellE><span class=GramE>tr.subtotal</span></span>
 <span class=SpellE>td</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-weight</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-weight</span>:
 700;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border</span>-top:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border</span>-top:
 1px <span class=SpellE>solid</span> <span class=SpellE><span class=GramE>var</span></span><span
 class=GramE>(</span>--<span class=SpellE>border</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>:
 #f8fafc;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2121,22 +2121,22 @@ class=GramE>(</span>--<span class=SpellE>border</span>);<o:p></o:p></p>
 <p class=MsoNormal><span class=SpellE><span class=GramE>tr.total</span></span> <span
 class=SpellE>td</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-weight</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-weight</span>:
 700;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>color: <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>color: <span
 class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>primary</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border</span>-top:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border</span>-top:
 2px <span class=SpellE>solid</span> <span class=SpellE><span class=GramE>var</span></span><span
 class=GramE>(</span>--<span class=SpellE>primary</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border</span>-bottom:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border</span>-bottom:
 2px <span class=SpellE>solid</span> <span class=SpellE><span class=GramE>var</span></span><span
 class=GramE>(</span>--<span class=SpellE>primary</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>primary</span>-light);<o:p></o:p></p>
 
@@ -2146,19 +2146,19 @@ class=SpellE>primary</span>-light);<o:p></o:p></p>
 
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>pill</span></span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>display</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>display</span>:
 <span class=SpellE>inline</span>-block;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>padding</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>padding</span>:
 3px 10px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border-radius</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border-radius</span>:
 999px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-weight</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-weight</span>:
 700;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-size</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-size</span>:
 0.92rem;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2187,10 +2187,10 @@ class=GramE>(</span>--neutral)<span class=GramE>; }</span><o:p></o:p></p>
 
 <p class=MsoNormal><span class=GramE>.chart</span>-box {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>-top:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>-top:
 10px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>text-align</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>text-align</span>:
 center;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2199,19 +2199,19 @@ center;<o:p></o:p></p>
 
 <p class=MsoNormal><span class=SpellE>svg</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>width</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>width</span>:
 100%;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>max-width</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>max-width</span>:
 680px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>height</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>height</span>:
 auto;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>display</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>display</span>:
 block;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>:
 0 auto;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2221,23 +2221,23 @@ block;<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>explanation</span></span>-box
 {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>-top:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>-top:
 16px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>padding</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>padding</span>:
 14px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>:
 #f8fafc;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'> </span><span
-style='mso-spacerun:yes'> </span><span class=SpellE>border-radius</span>: 8px;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â </span><span
+style='mso-spacerun:yes'>Â </span><span class=SpellE>border-radius</span>: 8px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border</span>:
 1px <span class=SpellE>solid</span> <span class=SpellE><span class=GramE>var</span></span><span
 class=GramE>(</span>--<span class=SpellE>border</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-size</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-size</span>:
 0.9rem;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2247,7 +2247,7 @@ class=GramE>(</span>--<span class=SpellE>border</span>);<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>limits</span></span><span
 class=SpellE>-wrapper</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>-top:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>-top:
 20px;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2257,46 +2257,46 @@ class=SpellE>-wrapper</span> {<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>limits</span></span><span
 class=SpellE>-btn</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>width</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>width</span>:
 100%;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>text-align</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>text-align</span>:
 <span class=SpellE>left</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>surface</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border</span>:
 1px <span class=SpellE>solid</span> <span class=SpellE><span class=GramE>var</span></span><span
 class=GramE>(</span>--<span class=SpellE>border</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border-radius</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border-radius</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>radius</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>padding</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>padding</span>:
 14px 18px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-size</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-size</span>:
 0.95rem;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-weight</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-weight</span>:
 700;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>color: <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>color: <span
 class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>primary</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>cursor: pointer;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>cursor: pointer;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>display</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>display</span>:
 <span class=SpellE>flex</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>justify-content</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>justify-content</span>:
 <span class=SpellE>space-between</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>align-items</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>align-items</span>:
 center;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2306,7 +2306,7 @@ center;<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>limits</span></span><span
 class=SpellE>-<span class=GramE>btn:hover</span></span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>primary</span>-light);<o:p></o:p></p>
 
@@ -2317,32 +2317,32 @@ class=SpellE>primary</span>-light);<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>limits</span></span><span
 class=SpellE>-content</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>display</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>display</span>:
 <span class=SpellE>none</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>background</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>background</span>:
 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>surface</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border</span>:
 1px <span class=SpellE>solid</span> <span class=SpellE><span class=GramE>var</span></span><span
 class=GramE>(</span>--<span class=SpellE>border</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border</span>-top:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border</span>-top:
 <span class=SpellE>none</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>border-radius</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>border-radius</span>:
 0 0 <span class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>radius</span>) <span class=SpellE><span class=GramE>var</span></span><span
 class=GramE>(</span>--<span class=SpellE>radius</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>padding</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>padding</span>:
 18px 20px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>font-size</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>font-size</span>:
 0.9rem;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>color: <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>color: <span
 class=SpellE><span class=GramE>var</span></span><span class=GramE>(</span>--<span
 class=SpellE>text</span>);<o:p></o:p></p>
 
@@ -2353,7 +2353,7 @@ class=SpellE>text</span>);<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>limits</span></span><span
 class=SpellE>-<span class=GramE>content.open</span></span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>display</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>display</span>:
 block;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2363,10 +2363,10 @@ block;<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>limits</span></span><span
 class=SpellE>-content</span> <span class=SpellE>ul</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin-left</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin-left</span>:
 20px;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>-top:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>-top:
 8px;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2376,7 +2376,7 @@ class=SpellE>-content</span> <span class=SpellE>ul</span> {<o:p></o:p></p>
 <p class=MsoNormal><span class=GramE>.<span class=SpellE>limits</span></span><span
 class=SpellE>-content</span> <span class=SpellE>li</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>margin</span>-bottom:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>margin</span>-bottom:
 8px;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -2385,7 +2385,7 @@ class=SpellE>-content</span> <span class=SpellE>li</span> {<o:p></o:p></p>
 class=SpellE>body</span>&gt; &lt;<span class=SpellE>div</span> <span
 class=SpellE>class</span>=&quot;container&quot;&gt; &lt;<span class=SpellE>header</span>&gt;
 &lt;h1&gt;Simulador de Modelos Contables&lt;/h1&gt; &lt;p&gt;Asignatura:
-Contabilidad Superior (3.º Año — Contador Público) | Módulo 2: Parámetros del
+Contabilidad Superior (3.Âº AÃ±o Â— Contador PÃºblico) | MÃ³dulo 2: ParÃ¡metros del
 Modelo Contable&lt;/p&gt; &lt;/<span class=SpellE>header</span>&gt;<o:p></o:p></p>
 
 <p class=MsoNormal><span class=GramE>&lt;!--</span> Datos fijos del caso
@@ -2395,56 +2395,56 @@ testigo --&gt;<o:p></o:p></p>
 class=SpellE>context</span>-bar&quot; aria-<span class=SpellE>label</span>=&quot;Datos
 fijos del caso patrimonial testigo&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>&lt;<span
 class=SpellE>div</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>context-item</span>&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;<span
 class=SpellE>strong</span>&gt;Patrimonio Inicial (t<span class=GramE>&#8320;)&lt;</span>/<span
 class=SpellE>strong</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>Caja: $40.000 |
-Mercaderías: $60.000 (100 u. a $<span class=GramE>600)&lt;</span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>Caja: $40.000 |
+MercaderÃ­as: $60.000 (100 u. a $<span class=GramE>600)&lt;</span><span
 class=SpellE>br</span> /&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>Capital Social
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>Capital Social
 Inicial: &lt;b&gt;$100.000&lt;/b&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>&lt;<span
 class=SpellE>div</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>context-item</span>&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;<span
-class=SpellE>strong</span>&gt;Contexto Económico Fijo&lt;/<span class=SpellE>strong</span>&gt;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;<span
+class=SpellE>strong</span>&gt;Contexto EconÃ³mico Fijo&lt;/<span class=SpellE>strong</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>Inflación del
-período (&amp;pi;): &lt;b&gt;50%&lt;/b&gt; (Coef. 1,<span class=GramE>50)&lt;</span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>InflaciÃ³n del
+perÃ­odo (&amp;pi;): &lt;b&gt;50%&lt;/b&gt; (Coef. 1,<span class=GramE>50)&lt;</span><span
 class=SpellE>br</span> /&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>Variación
-específica Mercaderías (v): &lt;b&gt;80%&lt;/b&gt; ($1.080/u.)<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>VariaciÃ³n
+especÃ­fica MercaderÃ­as (v): &lt;b&gt;80%&lt;/b&gt; ($1.080/u.)<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>&lt;<span
 class=SpellE>div</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>context-item</span>&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;<span
 class=SpellE>strong</span>&gt;Supuesto Operativo&lt;/<span class=SpellE>strong</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>Sin operaciones de
-compra/venta en el <span class=GramE>período.&lt;</span><span class=SpellE>br</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>Sin operaciones de
+compra/venta en el <span class=GramE>perÃ­odo.&lt;</span><span class=SpellE>br</span>
 /&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>Las 100 unidades
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>Las 100 unidades
 permanecen en existencia al cierre (t&#8321;).<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
 <p class=MsoNormal>&lt;/<span class=SpellE>section</span>&gt;<o:p></o:p></p>
@@ -2454,74 +2454,74 @@ class=SpellE>div</span>&gt;<o:p></o:p></p>
 <p class=MsoNormal>&lt;<span class=SpellE>div</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>grid-main</span>&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=GramE>&lt;!--</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=GramE>&lt;!--</span>
 Panel de Control: 3 Variables del Modelo --&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>&lt;aside <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>&lt;aside <span
 class=SpellE>class</span>=&quot;<span class=SpellE>card</span>&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;h2&gt;1.
-Parámetros del Modelo&lt;/h2&gt;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;h2&gt;1.
+ParÃ¡metros del Modelo&lt;/h2&gt;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;<span
 class=SpellE>div</span> <span class=SpellE>class</span>=&quot;control-<span
 class=SpellE>group</span>&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
 class=SpellE>label</span>&gt;1. Unidad de Medida&lt;/<span class=SpellE>label</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
 class=SpellE>div</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>segmented</span>&quot; role=&quot;<span class=SpellE>group</span>&quot;
 aria-<span class=SpellE>label</span>=&quot;Unidad de Medida&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>button</span> <span class=SpellE>type</span>=&quot;<span
 class=SpellE>button</span>&quot; id=&quot;<span class=SpellE>btn-um-het</span>&quot;
 <span class=SpellE>class</span>=&quot;active&quot; <span class=SpellE>onclick</span>=&quot;<span
 class=SpellE><span class=GramE>setParam</span></span><span class=GramE>(</span>'unidad',
-'<span class=SpellE>heterogenea</span>')&quot;&gt;Heterogénea&lt;/<span
+'<span class=SpellE>heterogenea</span>')&quot;&gt;HeterogÃ©nea&lt;/<span
 class=SpellE>button</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>button</span> <span class=SpellE>type</span>=&quot;<span
 class=SpellE>button</span>&quot; id=&quot;<span class=SpellE>btn-um-hom</span>&quot;
 <span class=SpellE>onclick</span>=&quot;<span class=SpellE><span class=GramE>setParam</span></span><span
-class=GramE>(</span>'unidad', '<span class=SpellE>homogenea</span>')&quot;&gt;Homogénea&lt;/<span
+class=GramE>(</span>'unidad', '<span class=SpellE>homogenea</span>')&quot;&gt;HomogÃ©nea&lt;/<span
 class=SpellE>button</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;<span
 class=SpellE>div</span> <span class=SpellE>class</span>=&quot;control-<span
 class=SpellE>group</span>&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
-class=SpellE>label</span>&gt;2. Criterio de Medición al Cierre&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
+class=SpellE>label</span>&gt;2. Criterio de MediciÃ³n al Cierre&lt;/<span
 class=SpellE>label</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
 class=SpellE>div</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>segmented</span>&quot; role=&quot;<span class=SpellE>group</span>&quot;
-aria-<span class=SpellE>label</span>=&quot;Criterio de Medición&quot;&gt;<o:p></o:p></p>
+aria-<span class=SpellE>label</span>=&quot;Criterio de MediciÃ³n&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>button</span> <span class=SpellE>type</span>=&quot;<span
 class=SpellE>button</span>&quot; id=&quot;<span class=SpellE>btn</span>-cm-<span
 class=SpellE>his</span>&quot; <span class=SpellE>class</span>=&quot;active&quot;
 <span class=SpellE>onclick</span>=&quot;<span class=SpellE><span class=GramE>setParam</span></span><span
 class=GramE>(</span>'<span class=SpellE>medicion</span>', '<span class=SpellE>historico</span>')&quot;&gt;Costo
-Histórico&lt;/<span class=SpellE>button</span>&gt;<o:p></o:p></p>
+HistÃ³rico&lt;/<span class=SpellE>button</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>button</span> <span class=SpellE>type</span>=&quot;<span
 class=SpellE>button</span>&quot; id=&quot;<span class=SpellE>btn</span>-cm-<span
 class=SpellE>cor</span>&quot; <span class=SpellE>onclick</span>=&quot;<span
@@ -2529,27 +2529,27 @@ class=SpellE><span class=GramE>setParam</span></span><span class=GramE>(</span>'
 class=SpellE>medicion</span>', 'corrientes')&quot;&gt;Valores Corrientes&lt;/<span
 class=SpellE>button</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;<span
 class=SpellE>div</span> <span class=SpellE>class</span>=&quot;control-<span
 class=SpellE>group</span>&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
 class=SpellE>label</span>&gt;3. Capital a Mantener&lt;/<span class=SpellE>label</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
 class=SpellE>div</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>segmented</span>&quot; role=&quot;<span class=SpellE>group</span>&quot;
 aria-<span class=SpellE>label</span>=&quot;Capital a Mantener&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>button</span> <span class=SpellE>type</span>=&quot;<span
 class=SpellE>button</span>&quot; id=&quot;<span class=SpellE>btn</span>-<span
 class=SpellE>cap</span>-fin&quot; <span class=SpellE>class</span>=&quot;active&quot;
@@ -2557,335 +2557,335 @@ class=SpellE>cap</span>-fin&quot; <span class=SpellE>class</span>=&quot;active&q
 class=GramE>(</span>'capital', 'financiero')&quot;&gt;Financiero&lt;/<span
 class=SpellE>button</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>button</span> <span class=SpellE>type</span>=&quot;<span
 class=SpellE>button</span>&quot; id=&quot;<span class=SpellE>btn</span>-<span
 class=SpellE>cap</span>-fis&quot; <span class=SpellE>onclick</span>=&quot;<span
 class=SpellE><span class=GramE>setParam</span></span><span class=GramE>(</span>'capital',
-'<span class=SpellE>fisico</span>')&quot;&gt;Físico&lt;/<span class=SpellE>button</span>&gt;<o:p></o:p></p>
+'<span class=SpellE>fisico</span>')&quot;&gt;FÃ­sico&lt;/<span class=SpellE>button</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;<span
 class=SpellE>div</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>model-badge</span>&quot; id=&quot;<span class=SpellE>model-summary</span>&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
 class=SpellE>span</span>&gt;Modelo Seleccionado:&lt;/<span class=SpellE>span</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>Contabilidad
-Tradicional (Moneda Heterogénea, Costo Histórico, Capital Financiero).<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>Contabilidad
+Tradicional (Moneda HeterogÃ©nea, Costo HistÃ³rico, Capital Financiero).<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>&lt;/aside&gt;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>&lt;/aside&gt;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=GramE>&lt;!--</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=GramE>&lt;!--</span>
 Panel de Resultados Contables --&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>&lt;<span
 class=SpellE>main</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>card</span>&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;h2&gt;2.
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;h2&gt;2.
 Impacto en los Estados Contables al Cierre (t<span class=GramE>&#8321;)&lt;</span>/h2&gt;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;<span
 class=SpellE>div</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>results-grid</span>&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span><span
-class=GramE>&lt;!--</span> Estado de Situación Patrimonial --&gt;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span><span
+class=GramE>&lt;!--</span> Estado de SituaciÃ³n Patrimonial --&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>&lt;table&gt;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;table&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>          </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>thead</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>th</span> <span class=SpellE>colspan</span>=&quot;2&quot;&gt;Estado
-de Situación Patrimonial&lt;/<span class=SpellE>th</span>&gt;<o:p></o:p></p>
+de SituaciÃ³n Patrimonial&lt;/<span class=SpellE>th</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>          </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>thead</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>          </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tbody</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span>&gt;Caja (Rubro <span class=GramE>monetario)&lt;</span>/<span
 class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>num</span>&quot; id=&quot;val-caja&quot;&gt;$40.000&lt;/<span
 class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span>&gt;Bienes de Cambio (100 <span class=GramE>u.)&lt;</span>/<span
 class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>num</span>&quot; id=&quot;val-bienes&quot;&gt;$60.000&lt;/<span
 class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tr</span> <span class=SpellE>class</span>=&quot;total&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span>&gt;TOTAL ACTIVO&lt;/<span class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>num</span>&quot; id=&quot;val-activo&quot;&gt;$100.000&lt;/<span
 class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span>&gt;Capital Social Nominal&lt;/<span class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>num</span>&quot;&gt;$100.000&lt;/<span class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
-class=SpellE>td</span>&gt;Ajuste de Capital (<span class=SpellE>Reexpresión</span>)&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
+class=SpellE>td</span>&gt;Ajuste de Capital (<span class=SpellE>ReexpresiÃ³n</span>)&lt;/<span
 class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>num</span>&quot; id=&quot;val-ajuste-<span class=SpellE>cap</span>&quot;&gt;$0&lt;/<span
 class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
-style='mso-spacerun:yes'>        </span>&lt;/<span class=SpellE>tr</span>&gt;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â </span>&lt;/<span class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
-class=SpellE>td</span>&gt;Reserva Mant. Capital Físico&lt;/<span class=SpellE>td</span>&gt;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
+class=SpellE>td</span>&gt;Reserva Mant. Capital FÃ­sico&lt;/<span class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>num</span>&quot; id=&quot;val-reserva-fis&quot;&gt;$0&lt;/<span
 class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span>&gt;Resultado del Ejercicio&lt;/<span class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>num</span>&quot; id=&quot;val-res-<span class=SpellE>pn</span>&quot;&gt;$0&lt;/<span
 class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tr</span> <span class=SpellE>class</span>=&quot;total&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span>&gt;TOTAL PATRIMONIO NETO&lt;/<span class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>num</span>&quot; id=&quot;val-<span class=SpellE>pn</span>-total&quot;&gt;$100.000&lt;/<span
 class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>          </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tbody</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>&lt;/table&gt;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;/table&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span><span
 class=GramE>&lt;!--</span> Estado de Resultados --&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>&lt;table&gt;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;table&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>          </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>thead</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>th</span> <span class=SpellE>colspan</span>=&quot;2&quot;&gt;Estado
-de Resultados del Período&lt;/<span class=SpellE>th</span>&gt;<o:p></o:p></p>
+de Resultados del PerÃ­odo&lt;/<span class=SpellE>th</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>          </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>thead</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>          </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tbody</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span>&gt;Ventas / Costo de Ventas&lt;/<span class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>num</span>&quot;&gt;$0&lt;/<span class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span>&gt;Resultado por Tenencia (<span class=SpellE>RxT</span>)&lt;/<span
 class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>num</span>&quot; id=&quot;val-<span class=SpellE>rxt</span>&quot;&gt;$0&lt;/<span
 class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
-class=SpellE>td</span>&gt;RECPAM (Exposición a la <span class=GramE>inflación)&lt;</span>/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
+class=SpellE>td</span>&gt;RECPAM (ExposiciÃ³n a la <span class=GramE>inflaciÃ³n)&lt;</span>/<span
 class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>num</span>&quot; id=&quot;val-<span class=SpellE>recpam</span>&quot;&gt;$0&lt;/<span
 class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>tr</span> <span class=SpellE>class</span>=&quot;subtotal&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span>&gt;Resultado Neto del Ejercicio&lt;/<span class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>              </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>td</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>num</span>&quot;&gt;&lt;<span class=SpellE>span</span> id=&quot;<span
 class=SpellE>pill</span>-resultado&quot; <span class=SpellE>class</span>=&quot;<span
 class=SpellE>pill</span> <span class=SpellE>zero</span>&quot;&gt;$0&lt;/<span
 class=SpellE>span</span>&gt;&lt;/<span class=SpellE>td</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>            </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tr</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>          </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>tbody</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>&lt;/table&gt;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;/table&gt;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;<span
 class=SpellE>div</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>explanation</span>-box&quot; id=&quot;<span class=SpellE>pedagogical</span>-note&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>          </span><span
-class=GramE>&lt;!--</span> Nota dinámica explicativa --&gt;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â  </span><span
+class=GramE>&lt;!--</span> Nota dinÃ¡mica explicativa --&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span class=GramE>&lt;!--</span>
-Gráfico SVG Comparativo de Composición del PN --&gt;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span class=GramE>&lt;!--</span>
+GrÃ¡fico SVG Comparativo de ComposiciÃ³n del PN --&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;h2&gt;3.
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;h2&gt;3.
 Estructura Comparativa del Patrimonio Neto al Cierre&lt;/h2&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;<span
 class=SpellE>div</span> <span class=SpellE>class</span>=&quot;chart-box&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
 class=SpellE>svg</span> id=&quot;chart-<span class=SpellE>svg</span>&quot; <span
 class=SpellE>viewBox</span>=&quot;0 0 640 220&quot; role=&quot;<span
-class=SpellE>img</span>&quot; aria-<span class=SpellE>label</span>=&quot;Gráfico
-de barras de composición del Patrimonio Neto&quot;&gt;&lt;/<span class=SpellE>svg</span>&gt;<o:p></o:p></p>
+class=SpellE>img</span>&quot; aria-<span class=SpellE>label</span>=&quot;GrÃ¡fico
+de barras de composiciÃ³n del Patrimonio Neto&quot;&gt;&lt;/<span class=SpellE>svg</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>&lt;/<span
 class=SpellE>main</span>&gt;<o:p></o:p></p>
 
 <p class=MsoNormal>&lt;/<span class=SpellE>div</span>&gt;<o:p></o:p></p>
@@ -2893,75 +2893,75 @@ class=SpellE>main</span>&gt;<o:p></o:p></p>
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <p class=MsoNormal><span class=GramE>&lt;!--</span> Transparencia
-Epistemológica: Límites del Modelo --&gt;<o:p></o:p></p>
+EpistemolÃ³gica: LÃ­mites del Modelo --&gt;<o:p></o:p></p>
 
 <p class=MsoNormal>&lt;<span class=SpellE>section</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>limits-wrapper</span>&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>&lt;<span
 class=SpellE>button</span> <span class=SpellE>type</span>=&quot;<span
 class=SpellE>button</span>&quot; <span class=SpellE>class</span>=&quot;<span
 class=SpellE>limits-btn</span>&quot; id=&quot;<span class=SpellE>toggle-limits</span>&quot;
 aria-<span class=SpellE>expanded</span>=&quot;false&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;<span
-class=SpellE>span</span>&gt;Límites del Modelo (Transparencia Epistemológica y <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;<span
+class=SpellE>span</span>&gt;LÃ­mites del Modelo (Transparencia EpistemolÃ³gica y <span
 class=GramE>Normativa)&lt;</span>/<span class=SpellE>span</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;<span
 class=SpellE>span</span> id=&quot;<span class=SpellE>limits-arrow</span>&quot;&gt;<span
 style='font-family:"Arial",sans-serif'>&#9660;</span> Mostrar&lt;/<span
 class=SpellE>span</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>&lt;/<span
 class=SpellE>button</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>&lt;<span
 class=SpellE>div</span> <span class=SpellE>class</span>=&quot;<span
 class=SpellE>limits-content</span>&quot; id=&quot;<span class=SpellE>limits</span>-panel&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;p&gt;Este
-simulador constituye una simplificación didáctica diseñada para aislar el
-comportamiento teórico de las tres variables de un modelo contable. En la
-práctica profesional vigente en Argentina, deben considerarse las siguientes
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;p&gt;Este
+simulador constituye una simplificaciÃ³n didÃ¡ctica diseÃ±ada para aislar el
+comportamiento teÃ³rico de las tres variables de un modelo contable. En la
+prÃ¡ctica profesional vigente en Argentina, deben considerarse las siguientes
 limitaciones:&lt;/p&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;<span
 class=SpellE>ul</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
-class=SpellE>li</span>&gt;&lt;<span class=SpellE>strong</span>&gt;Valor límite
-o valor recuperable de los activos (RT <span class=SpellE>N°</span> 54 - <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
+class=SpellE>li</span>&gt;&lt;<span class=SpellE>strong</span>&gt;Valor lÃ­mite
+o valor recuperable de los activos (RT <span class=SpellE>NÂ°</span> 54 - <span
 class=GramE>NUA):&lt;</span>/<span class=SpellE>strong</span>&gt; El simulador
-aplica directamente el criterio de medición seleccionado (costo histórico o
-costo de reposición) sin efectuar la comparación obligatoria al cierre con el
+aplica directamente el criterio de mediciÃ³n seleccionado (costo histÃ³rico o
+costo de reposiciÃ³n) sin efectuar la comparaciÃ³n obligatoria al cierre con el
 &lt;em&gt;valor recuperable&lt;/em&gt; del activo (el mayor entre su valor neto
-de realización y su valor de uso), tal como exige la Resolución Técnica <span
-class=SpellE>N°</span> 54 (Norma Unificada Argentina) y las normas contables
+de realizaciÃ³n y su valor de uso), tal como exige la ResoluciÃ³n TÃ©cnica <span
+class=SpellE>NÂ°</span> 54 (Norma Unificada Argentina) y las normas contables
 profesionales <span class=GramE>vigentes.&lt;</span>/<span class=SpellE>li</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
 class=SpellE>li</span>&gt;&lt;<span class=SpellE>strong</span>&gt;Impuesto a
 las ganancias diferido:&lt;/<span class=SpellE>strong</span>&gt; No se
 contempla el reconocimiento de activos o pasivos por impuesto diferido
-derivados de las diferencias temporarias entre la medición contable (por
-ejemplo, al aplicar valores corrientes o ajuste por inflación) y la valuación
+derivados de las diferencias temporarias entre la mediciÃ³n contable (por
+ejemplo, al aplicar valores corrientes o ajuste por inflaciÃ³n) y la valuaciÃ³n
 impositiva de los bienes de <span class=GramE>cambio.&lt;</span>/<span
 class=SpellE>li</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
-class=SpellE>li</span>&gt;&lt;<span class=SpellE>strong</span>&gt;Simplificación
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
+class=SpellE>li</span>&gt;&lt;<span class=SpellE>strong</span>&gt;SimplificaciÃ³n
 patrimonial y operativa:&lt;/<span class=SpellE>strong</span>&gt; Se abstrae la
 existencia de pasivos monetarios o en especie, tenencia de moneda extranjera y
 operaciones transaccionales (compras y ventas durante el ejercicio) para
-focalizar exclusivamente en los resultados por exposición al cambio en el poder
+focalizar exclusivamente en los resultados por exposiciÃ³n al cambio en el poder
 adquisitivo de la moneda (RECPAM) y los resultados por tenencia (<span
 class=SpellE>RxT</span><span class=GramE>).&lt;</span>/<span class=SpellE>li</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;/<span
 class=SpellE>ul</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>&lt;/<span
 class=SpellE>div</span>&gt;<o:p></o:p></p>
 
 <p class=MsoNormal>&lt;/<span class=SpellE>section</span>&gt;<o:p></o:p></p>
@@ -2974,23 +2974,23 @@ BIENES_INICIAL = 60000; <span class=SpellE>const</span> CAPITAL_INICIAL =
 100000; <span class=SpellE>const</span> INFLACION = 0.50; // 50% <span
 class=SpellE>const</span> VAR_ESPECIFICA = 0.80; // 80%<o:p></o:p></p>
 
-<p class=MsoNormal>// Estado actual de los 3 parámetros del modelo<o:p></o:p></p>
+<p class=MsoNormal>// Estado actual de los 3 parÃ¡metros del modelo<o:p></o:p></p>
 
 <p class=MsoNormal><span class=SpellE>const</span> <span class=SpellE>state</span>
 = {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>unidad: '<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>unidad: '<span
 class=SpellE>heterogenea</span><span class=GramE>',<span
-style='mso-spacerun:yes'>   </span></span>// '<span class=SpellE>heterogenea</span>'
+style='mso-spacerun:yes'>Â Â  </span></span>// '<span class=SpellE>heterogenea</span>'
 | '<span class=SpellE>homogenea</span>'<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>medicion</span>:
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>medicion</span>:
 '<span class=SpellE>historico</span><span class=GramE>',<span
-style='mso-spacerun:yes'>   </span></span>// '<span class=SpellE>historico</span>'
+style='mso-spacerun:yes'>Â Â  </span></span>// '<span class=SpellE>historico</span>'
 | 'corrientes'<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>capital:
-'financiero'<span style='mso-spacerun:yes'>    </span>// 'financiero' | '<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>capital:
+'financiero'<span style='mso-spacerun:yes'>Â Â Â  </span>// 'financiero' | '<span
 class=SpellE>fisico</span>'<o:p></o:p></p>
 
 <p class=MsoNormal>};<o:p></o:p></p>
@@ -3000,15 +3000,15 @@ class=SpellE>fisico</span>'<o:p></o:p></p>
 <p class=MsoNormal><span class=SpellE>function</span> <span class=SpellE>formatCurrency</span>(<span
 class=SpellE>value</span>) {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>sign</span> = <span class=SpellE>value</span> &lt; <span
 class=GramE>0 ?</span> '-' : '';<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>absVal</span> = <span class=SpellE>Math.round</span>(<span
 class=SpellE>Math.abs</span>(<span class=SpellE>value</span>));<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>return</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>return</span>
 <span class=SpellE>sign</span> + '$' + <span class=SpellE>absVal.toLocaleString</span>('es-AR');<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -3019,13 +3019,13 @@ class=SpellE>Math.abs</span>(<span class=SpellE>value</span>));<o:p></o:p></p>
 class=GramE>setParam</span></span><span class=GramE>(</span><span class=SpellE>key</span>,
 <span class=SpellE>value</span>) {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>state</span>[<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>state</span>[<span
 class=SpellE>key</span>] = <span class=SpellE>value</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>updateButtons</span></span><span class=GramE>(</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>calculateAndRender</span></span><span class=GramE>(</span>);<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
@@ -3035,13 +3035,13 @@ class=GramE>calculateAndRender</span></span><span class=GramE>(</span>);<o:p></o
 <p class=MsoNormal><span class=SpellE>function</span> <span class=SpellE><span
 class=GramE>updateButtons</span></span><span class=GramE>(</span>) {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('<span class=SpellE>btn-um-het</span>'<span
 class=GramE>).<span class=SpellE>classList.toggle</span></span>('active', <span
 class=SpellE><span class=GramE>state.unidad</span></span> === '<span
 class=SpellE>heterogenea</span>');<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('<span class=SpellE>btn-um-hom</span>'<span
 class=GramE>).<span class=SpellE>classList.toggle</span></span>('active', <span
 class=SpellE><span class=GramE>state.unidad</span></span> === '<span
@@ -3049,13 +3049,13 @@ class=SpellE>homogenea</span>');<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('<span class=SpellE>btn</span>-cm-<span
 class=SpellE>his</span>'<span class=GramE>).<span class=SpellE>classList.toggle</span></span>('active',
 <span class=SpellE><span class=GramE>state.medicion</span></span> === '<span
 class=SpellE>historico</span>');<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('<span class=SpellE>btn</span>-cm-<span
 class=SpellE>cor</span>'<span class=GramE>).<span class=SpellE>classList.toggle</span></span>('active',
 <span class=SpellE><span class=GramE>state.medicion</span></span> ===
@@ -3063,11 +3063,11 @@ class=SpellE>cor</span>'<span class=GramE>).<span class=SpellE>classList.toggle<
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=GramE>document.getElementById</span>('btn-cap-fin'<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=GramE>document.getElementById</span>('btn-cap-fin'<span
 class=GramE>).classList.toggle</span>('active', <span class=SpellE><span
 class=GramE>state.capital</span></span> === 'financiero');<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=GramE>document.getElementById</span>('btn-cap-fis'<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=GramE>document.getElementById</span>('btn-cap-fis'<span
 class=GramE>).classList.toggle</span>('active', <span class=SpellE><span
 class=GramE>state.capital</span></span> === '<span class=SpellE>fisico</span>');<o:p></o:p></p>
 
@@ -3078,50 +3078,50 @@ class=GramE>state.capital</span></span> === '<span class=SpellE>fisico</span>');
 <p class=MsoNormal><span class=SpellE>function</span> <span class=SpellE><span
 class=GramE>calculateAndRender</span></span><span class=GramE>(</span>) {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>// 1. Medición de
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>// 1. MediciÃ³n de
 Activos al Cierre<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>cajaCierre</span> = CAJA_INICIAL; // Rubro monetario:
 siempre conserva su valor nominal<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>let</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>let</span>
 <span class=SpellE>bienesCierre</span> = BIENES_INICIAL;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>if</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>if</span>
 (<span class=SpellE><span class=GramE>state.medicion</span></span> ===
 'corrientes') {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>bienesCierre</span> = BIENES_INICIAL * (1 + VAR_ESPECIFICA); //
 60.000 * 1.80 = 108.000<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>} <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>} <span
 class=SpellE>else</span> <span class=SpellE>if</span> (<span class=SpellE><span
 class=GramE>state.unidad</span></span> === '<span class=SpellE>homogenea</span>')
 {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>bienesCierre</span> = BIENES_INICIAL * (1 + INFLACION<span
-class=GramE>);<span style='mso-spacerun:yes'>   </span></span><span
-style='mso-spacerun:yes'>   </span>// 60.000 * 1.50 = 90.000<o:p></o:p></p>
+class=GramE>);<span style='mso-spacerun:yes'>Â Â  </span></span><span
+style='mso-spacerun:yes'>Â Â Â </span>// 60.000 * 1.50 = 90.000<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>}<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>}<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>activoTotal</span> = <span class=SpellE>cajaCierre</span> + <span
 class=SpellE>bienesCierre</span>;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>// 2. Mantenimiento
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>// 2. Mantenimiento
 de Capital (Componentes del PN excluyendo resultados)<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>ajusteCapital</span> = (<span class=SpellE><span
 class=GramE>state.unidad</span></span> === '<span class=SpellE>homogenea</span>'<span
 class=GramE>) ?</span> CAPITAL_INICIAL * <span class=GramE>INFLACION :</span>
@@ -3129,166 +3129,166 @@ class=GramE>) ?</span> CAPITAL_INICIAL * <span class=GramE>INFLACION :</span>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>// Reserva por
-mantenimiento del capital físico (mayor valor específico del bien necesario
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>// Reserva por
+mantenimiento del capital fÃ­sico (mayor valor especÃ­fico del bien necesario
 para reponer capacidad operativa)<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>let</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>let</span>
 <span class=SpellE>reservaCapitalFisico</span> = 0;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>if</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>if</span>
 (<span class=SpellE><span class=GramE>state.capital</span></span> === '<span
 class=SpellE>fisico</span>') {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>const</span> <span class=SpellE>costoReposicion</span> =
 BIENES_INICIAL * (1 + VAR_ESPECIFICA); // 108.000<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>const</span> <span class=SpellE>baseComparacion</span> = (<span
 class=SpellE><span class=GramE>state.unidad</span></span> === '<span
 class=SpellE>homogenea</span>')<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>? BIENES_INICIAL
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>? BIENES_INICIAL
 * (1 + INFLACION) // 90.000<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>: BIENES_<span
-class=GramE>INICIAL;<span style='mso-spacerun:yes'>   </span></span><span
-style='mso-spacerun:yes'>               </span>// 60.000<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>: BIENES_<span
+class=GramE>INICIAL;<span style='mso-spacerun:yes'>Â Â  </span></span><span
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â </span>// 60.000<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>// Solo se
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>// Solo se
 constituye reserva si el bien se mide a valores corrientes (o absorbe la
-revalorización física)<o:p></o:p></p>
+revalorizaciÃ³n fÃ­sica)<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>if</span> (<span class=SpellE><span class=GramE>state.medicion</span></span>
 === 'corrientes') {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span><span
 class=SpellE>reservaCapitalFisico</span> = <span class=SpellE>costoReposicion</span>
 - <span class=SpellE>baseComparacion</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>}<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>}<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>}<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>}<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>// 3. Resultados del
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>// 3. Resultados del
 Ejercicio<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>recpam</span> = (<span class=SpellE><span class=GramE>state.unidad</span></span>
 === '<span class=SpellE>homogenea</span>'<span class=GramE>) ?</span>
 -(CAJA_INICIAL * INFLACION<span class=GramE>) :</span> 0;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>let</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>let</span>
 <span class=SpellE>rxt</span> = 0;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>if</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>if</span>
 (<span class=SpellE><span class=GramE>state.medicion</span></span> ===
 'corrientes' &amp;&amp; <span class=SpellE><span class=GramE>state.capital</span></span>
 === 'financiero') {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>if</span> (<span class=SpellE><span class=GramE>state.unidad</span></span>
 === '<span class=SpellE>homogenea</span>') {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span><span
 class=SpellE>rxt</span> = BIENES_INICIAL * (VAR_ESPECIFICA - INFLACION); //
 60.000 * (0.80 - 0.50) = 18.000<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>} <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>} <span
 class=SpellE>else</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span><span
 class=SpellE>rxt</span> = BIENES_INICIAL * VAR_<span class=GramE>ESPECIFICA;<span
-style='mso-spacerun:yes'>   </span></span><span
-style='mso-spacerun:yes'>            </span>// 60.000 * 0.80 = 48.000<o:p></o:p></p>
+style='mso-spacerun:yes'>Â Â  </span></span><span
+style='mso-spacerun:yes'>Â Â Â Â Â Â Â Â Â Â Â Â </span>// 60.000 * 0.80 = 48.000<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>}<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>}<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>}<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>}<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>resultadoTotal</span> = <span class=SpellE>recpam</span> + <span
 class=SpellE>rxt</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>pnTotal</span> = CAPITAL_INICIAL + <span class=SpellE>ajusteCapital</span>
 + <span class=SpellE>reservaCapitalFisico</span> + <span class=SpellE>resultadoTotal</span>;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>// Renderizado
-numérico en tablas<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>// Renderizado
+numÃ©rico en tablas<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('val-caja'<span class=GramE>).<span
 class=SpellE>textContent</span></span> = <span class=SpellE>formatCurrency</span>(<span
 class=SpellE>cajaCierre</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('val-bienes'<span
 class=GramE>).<span class=SpellE>textContent</span></span> = <span
 class=SpellE>formatCurrency</span>(<span class=SpellE>bienesCierre</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('val-activo'<span
 class=GramE>).<span class=SpellE>textContent</span></span> = <span
 class=SpellE>formatCurrency</span>(<span class=SpellE>activoTotal</span>);<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('val-ajuste-<span
 class=SpellE>cap</span>'<span class=GramE>).<span class=SpellE>textContent</span></span>
 = <span class=SpellE>formatCurrency</span>(<span class=SpellE>ajusteCapital</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('val-reserva-fis'<span
 class=GramE>).<span class=SpellE>textContent</span></span> = <span
 class=SpellE>formatCurrency</span>(<span class=SpellE>reservaCapitalFisico</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('val-res-<span class=SpellE>pn</span>'<span
 class=GramE>).<span class=SpellE>textContent</span></span> = <span
 class=SpellE>formatCurrency</span>(<span class=SpellE>resultadoTotal</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('val-<span class=SpellE>pn</span>-total'<span
 class=GramE>).<span class=SpellE>textContent</span></span> = <span
 class=SpellE>formatCurrency</span>(<span class=SpellE>pnTotal</span>);<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('val-<span class=SpellE>rxt</span>'<span
 class=GramE>).<span class=SpellE>textContent</span></span> = <span
 class=SpellE>formatCurrency</span>(<span class=SpellE>rxt</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('val-<span class=SpellE>recpam</span>'<span
 class=GramE>).<span class=SpellE>textContent</span></span> = <span
 class=SpellE>formatCurrency</span>(<span class=SpellE>recpam</span>);<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>pill</span> = <span class=SpellE><span class=GramE>document.getElementById</span></span>('<span
 class=SpellE>pill</span>-resultado');<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>pill.textContent</span></span> = <span class=SpellE>formatCurrency</span>(<span
 class=SpellE>resultadoTotal</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>pill.className</span></span> = '<span class=SpellE>pill</span> ' +
 (<span class=SpellE>resultadoTotal</span> &gt; <span class=GramE>0 ?</span> '<span
 class=SpellE>pos</span><span class=GramE>' :</span> (<span class=SpellE>resultadoTotal</span>
@@ -3297,10 +3297,10 @@ class=GramE>' :</span> '<span class=SpellE>zero</span>'));<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>renderNarrative</span></span><span class=GramE>(</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>renderChart</span></span><span class=GramE>(</span>CAPITAL_INICIAL,
 <span class=SpellE>ajusteCapital</span>, <span class=SpellE>reservaCapitalFisico</span>,
 <span class=SpellE>resultadoTotal</span>);<o:p></o:p></p>
@@ -3312,139 +3312,139 @@ class=GramE>renderChart</span></span><span class=GramE>(</span>CAPITAL_INICIAL,
 <p class=MsoNormal><span class=SpellE>function</span> <span class=SpellE><span
 class=GramE>renderNarrative</span></span><span class=GramE>(</span>) {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>umTxt</span> = <span class=SpellE><span class=GramE>state.unidad</span></span>
 === '<span class=SpellE>homogenea</span><span class=GramE>' ?</span> 'Moneda
-Homogénea<span class=GramE>' :</span> 'Moneda Heterogénea';<o:p></o:p></p>
+HomogÃ©nea<span class=GramE>' :</span> 'Moneda HeterogÃ©nea';<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>cmTxt</span> = <span class=SpellE><span class=GramE>state.medicion</span></span>
 === 'corrientes<span class=GramE>' ?</span> 'Valores Corrientes<span
-class=GramE>' :</span> 'Costo Histórico';<o:p></o:p></p>
+class=GramE>' :</span> 'Costo HistÃ³rico';<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>capTxt</span> = <span class=SpellE><span class=GramE>state.capital</span></span>
 === '<span class=SpellE>fisico</span><span class=GramE>' ?</span> 'Capital
-Físico<span class=GramE>' :</span> 'Capital Financiero';<o:p></o:p></p>
+FÃ­sico<span class=GramE>' :</span> 'Capital Financiero';<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>let</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>let</span>
 <span class=SpellE>badgeLabel</span> = `${<span class=SpellE>umTxt</span>} + ${<span
 class=SpellE>cmTxt</span>} + ${<span class=SpellE>capTxt</span>}`;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>if</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>if</span>
 (<span class=SpellE><span class=GramE>state.unidad</span></span> === '<span
 class=SpellE>homogenea</span>' &amp;&amp; <span class=SpellE><span class=GramE>state.medicion</span></span>
 === 'corrientes' &amp;&amp; <span class=SpellE><span class=GramE>state.capital</span></span>
 === 'financiero') {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>badgeLabel</span> += ' (Modelo Vigente NCP / RT 54)';<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>} <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>} <span
 class=SpellE>else</span> <span class=SpellE>if</span> (<span class=SpellE><span
 class=GramE>state.unidad</span></span> === '<span class=SpellE>heterogenea</span>'
 &amp;&amp; <span class=SpellE><span class=GramE>state.medicion</span></span>
 === '<span class=SpellE>historico</span>' &amp;&amp; <span class=SpellE><span
 class=GramE>state.capital</span></span> === 'financiero') {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>badgeLabel</span> += ' (Contabilidad Tradicional)';<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>}<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>}<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('<span class=SpellE>model-summary</span>'<span
 class=GramE>).<span class=SpellE>innerHTML</span></span> = `&lt;<span
-class=SpellE>span</span>&gt;Combinación Activa:&lt;/<span class=SpellE>span</span>&gt;${<span
+class=SpellE>span</span>&gt;CombinaciÃ³n Activa:&lt;/<span class=SpellE>span</span>&gt;${<span
 class=SpellE>badgeLabel</span>}`;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>let</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>let</span>
 note = '';<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>if</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>if</span>
 (<span class=SpellE><span class=GramE>state.capital</span></span> === '<span
 class=SpellE>fisico</span>' &amp;&amp; <span class=SpellE><span class=GramE>state.medicion</span></span>
 === '<span class=SpellE>historico</span>') {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>note = '&lt;<span
-class=SpellE>strong</span>&gt;Observación teórica:&lt;/<span class=SpellE>strong</span>&gt;
-El mantenimiento de Capital Físico requiere medir los bienes operativos a
-Valores Corrientes (costo de reposición). Al mantener Costo Histórico, no se
-reconoce la revalorización física de las mercaderías.';<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>note = '&lt;<span
+class=SpellE>strong</span>&gt;ObservaciÃ³n teÃ³rica:&lt;/<span class=SpellE>strong</span>&gt;
+El mantenimiento de Capital FÃ­sico requiere medir los bienes operativos a
+Valores Corrientes (costo de reposiciÃ³n). Al mantener Costo HistÃ³rico, no se
+reconoce la revalorizaciÃ³n fÃ­sica de las mercaderÃ­as.';<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>} <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>} <span
 class=SpellE>else</span> <span class=SpellE>if</span> (<span class=SpellE><span
 class=GramE>state.unidad</span></span> === '<span class=SpellE>homogenea</span>'
 &amp;&amp; <span class=SpellE><span class=GramE>state.medicion</span></span>
 === 'corrientes' &amp;&amp; <span class=SpellE><span class=GramE>state.capital</span></span>
 === 'financiero') {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>note = '&lt;<span
-class=SpellE>strong</span>&gt;Análisis del modelo vigente:&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>note = '&lt;<span
+class=SpellE>strong</span>&gt;AnÃ¡lisis del modelo vigente:&lt;/<span
 class=SpellE>strong</span>&gt; Se reconoce el RECPAM negativo (-$20.000) por
-mantener efectivo expuesto a la inflación y un Resultado por Tenencia real
-positivo (+$18.000) porque el precio específico del bien (+80%) superó a la
-inflación (+50%).';<o:p></o:p></p>
+mantener efectivo expuesto a la inflaciÃ³n y un Resultado por Tenencia real
+positivo (+$18.000) porque el precio especÃ­fico del bien (+80%) superÃ³ a la
+inflaciÃ³n (+50%).';<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>} <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>} <span
 class=SpellE>else</span> <span class=SpellE>if</span> (<span class=SpellE><span
 class=GramE>state.unidad</span></span> === '<span class=SpellE>heterogenea</span>'
 &amp;&amp; <span class=SpellE><span class=GramE>state.medicion</span></span>
 === 'corrientes' &amp;&amp; <span class=SpellE><span class=GramE>state.capital</span></span>
 === 'financiero') {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>note = '&lt;<span
-class=SpellE>strong</span>&gt;Distorsión por moneda nominal:&lt;/<span
-class=SpellE>strong</span>&gt; Al no ajustar por inflación, se omite la pérdida
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>note = '&lt;<span
+class=SpellE>strong</span>&gt;DistorsiÃ³n por moneda nominal:&lt;/<span
+class=SpellE>strong</span>&gt; Al no ajustar por inflaciÃ³n, se omite la pÃ©rdida
 por tenencia de efectivo (RECPAM) y se sobreestima la ganancia por tenencia
-(+$48.000) mezclando inflación con variación específica.';<o:p></o:p></p>
+(+$48.000) mezclando inflaciÃ³n con variaciÃ³n especÃ­fica.';<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>} <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>} <span
 class=SpellE>else</span> <span class=SpellE>if</span> (<span class=SpellE><span
 class=GramE>state.unidad</span></span> === '<span class=SpellE>homogenea</span>'
 &amp;&amp; <span class=SpellE><span class=GramE>state.medicion</span></span>
 === '<span class=SpellE>historico</span>' &amp;&amp; <span class=SpellE><span
 class=GramE>state.capital</span></span> === 'financiero') {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>note = '&lt;<span
-class=SpellE>strong</span>&gt;Costo histórico <span class=SpellE>reexpresado</span>:&lt;/<span
-class=SpellE>strong</span>&gt; Las mercaderías se ajustan por inflación
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>note = '&lt;<span
+class=SpellE>strong</span>&gt;Costo histÃ³rico <span class=SpellE>reexpresado</span>:&lt;/<span
+class=SpellE>strong</span>&gt; Las mercaderÃ­as se ajustan por inflaciÃ³n
 ($90.000) sin generar <span class=SpellE>RxT</span>, pero se reconoce la
-pérdida real de poder adquisitivo de la caja (-$20.000 de RECPAM).';<o:p></o:p></p>
+pÃ©rdida real de poder adquisitivo de la caja (-$20.000 de RECPAM).';<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>} <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>} <span
 class=SpellE>else</span> <span class=SpellE>if</span> (<span class=SpellE><span
 class=GramE>state.capital</span></span> === '<span class=SpellE>fisico</span>'
 &amp;&amp; <span class=SpellE><span class=GramE>state.medicion</span></span>
 === 'corrientes') {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>note = '&lt;<span
-class=SpellE>strong</span>&gt;Efecto del Capital Físico:&lt;/<span
-class=SpellE>strong</span>&gt; El mayor valor de las mercaderías por encima del
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>note = '&lt;<span
+class=SpellE>strong</span>&gt;Efecto del Capital FÃ­sico:&lt;/<span
+class=SpellE>strong</span>&gt; El mayor valor de las mercaderÃ­as por encima del
 capital mantenido no se considera ganancia distribuible, sino una
-&lt;em&gt;Reserva por Mantenimiento de Capital Físico&lt;/em&gt; dentro del
+&lt;em&gt;Reserva por Mantenimiento de Capital FÃ­sico&lt;/em&gt; dentro del
 Patrimonio Neto.';<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>} <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>} <span
 class=SpellE>else</span> {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>note = '&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>note = '&lt;<span
 class=SpellE>strong</span>&gt;Contabilidad Tradicional:&lt;/<span class=SpellE>strong</span>&gt;
-Bajo el principio de costo histórico en moneda nominal y sin transacciones, el
+Bajo el principio de costo histÃ³rico en moneda nominal y sin transacciones, el
 patrimonio permanece inalterado en $100.000, ocultando tanto el deterioro
-monetario como la valorización de los bienes.';<o:p></o:p></p>
+monetario como la valorizaciÃ³n de los bienes.';<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>}<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>}<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>document.getElementById</span></span>('<span class=SpellE>pedagogical</span>-note'<span
 class=GramE>).<span class=SpellE>innerHTML</span></span> = note;<o:p></o:p></p>
 
@@ -3457,102 +3457,102 @@ class=GramE>renderChart</span></span><span class=GramE>(</span><span
 class=SpellE>capNom</span>, <span class=SpellE>ajCap</span>, <span
 class=SpellE>resFis</span>, <span class=SpellE>resEj</span>) {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>svg</span> = <span class=SpellE><span class=GramE>document.getElementById</span></span>('chart-<span
 class=SpellE>svg</span>');<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>items</span> = [<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span class=GramE>{
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span class=GramE>{
 <span class=SpellE>label</span></span>: 'Capital Nominal', val: <span
 class=SpellE>capNom</span>, color: '#1e3a5f<span class=GramE>' }</span>,<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span class=GramE>{
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span class=GramE>{
 <span class=SpellE>label</span></span>: 'Ajuste Capital', val: <span
 class=SpellE>ajCap</span>, color: '#3b82f6<span class=GramE>' }</span>,<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span class=GramE>{
-<span class=SpellE>label</span></span>: 'Reserva Cap. Físico', val: <span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span class=GramE>{
+<span class=SpellE>label</span></span>: 'Reserva Cap. FÃ­sico', val: <span
 class=SpellE>resFis</span>, color: '#0d9488<span class=GramE>' }</span>,<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span class=GramE>{
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span class=GramE>{
 <span class=SpellE>label</span></span>: 'Resultado Ejercicio', val: <span
 class=SpellE>resEj</span>, color: <span class=SpellE>resEj</span> &gt;= <span
 class=GramE>0 ?</span> '#16a34a<span class=GramE>' :</span> '#dc2626<span
 class=GramE>' }</span><o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>];<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>];<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>maxAbs</span> = 110000;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>zeroY</span> = 145;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>scale</span> = 115 / <span class=SpellE>maxAbs</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>barWidth</span> = 90;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 gap = 55;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>startX</span> = 65;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>let</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>let</span>
 <span class=SpellE>html</span> = `<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;line
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;line
 x1=&quot;35&quot; y1=&quot;${<span class=SpellE>zeroY</span>}&quot;
 x2=&quot;610&quot; y2=&quot;${<span class=SpellE>zeroY</span>}&quot; <span
 class=SpellE>stroke</span>=&quot;#94a3b8&quot; <span class=SpellE>stroke-width</span>=&quot;1.5&quot;
 /&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>&lt;<span
 class=SpellE>text</span> x=&quot;30&quot; y=&quot;${<span class=SpellE>zeroY</span>
 + 4}&quot; <span class=SpellE>font-size</span>=&quot;11&quot; <span
 class=SpellE>fill</span>=&quot;#64748b&quot; <span class=SpellE>text</span>-anchor=&quot;<span
 class=SpellE>end</span>&quot;&gt;$0&lt;/<span class=SpellE>text</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>`;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>`;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>items.forEach</span></span>((<span class=SpellE>item</span>, <span
 class=SpellE>idx</span>) =&gt; {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>const</span> x = <span class=SpellE>startX</span> + <span
 class=SpellE>idx</span> * (<span class=SpellE>barWidth</span> + gap);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>const</span> h = <span class=SpellE>Math.abs</span>(<span
 class=SpellE>item.val</span>) * <span class=SpellE>scale</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>const</span> y = <span class=SpellE>item.val</span> &gt;= <span
 class=GramE>0 ?</span> <span class=SpellE>zeroY</span> - <span class=GramE>h :</span>
 <span class=SpellE>zeroY</span>;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>const</span> <span class=SpellE>labelY</span> = <span
 class=SpellE>item.val</span> &gt;= <span class=GramE>0 ?</span> y - <span
 class=GramE>6 :</span> y + h + 14;<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span><span
 class=SpellE>html</span> += `<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
 class=SpellE>rect</span> x=&quot;${x}&quot; y=&quot;${y}&quot; <span
 class=SpellE>width</span>=&quot;${<span class=SpellE>barWidth</span>}&quot; <span
 class=SpellE>height</span>=&quot;${<span class=SpellE><span class=GramE>Math.max</span></span><span
@@ -3560,65 +3560,65 @@ class=GramE>(</span>h, 2)}&quot; <span class=SpellE>fill</span>=&quot;${<span
 class=SpellE><span class=GramE>item.color</span></span>}&quot; <span
 class=SpellE>rx</span>=&quot;4&quot; /&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
 class=SpellE>text</span> x=&quot;${x + <span class=SpellE>barWidth</span> /
 2}&quot; y=&quot;${<span class=SpellE>labelY</span>}&quot; <span class=SpellE>font-size</span>=&quot;12&quot;
 <span class=SpellE>font-weight</span>=&quot;700&quot; <span class=SpellE>fill</span>=&quot;#1e293b&quot;
 <span class=SpellE>text</span>-anchor=&quot;<span class=SpellE>middle</span>&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>${<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>${<span
 class=SpellE>formatCurrency</span>(<span class=SpellE>item.val</span>)}<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>text</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;<span
 class=SpellE>text</span> x=&quot;${x + <span class=SpellE>barWidth</span> /
 2}&quot; y=&quot;205&quot; <span class=SpellE>font-size</span>=&quot;11.5&quot;
 <span class=SpellE>font-weight</span>=&quot;600&quot; <span class=SpellE>fill</span>=&quot;#475569&quot;
 <span class=SpellE>text</span>-anchor=&quot;<span class=SpellE>middle</span>&quot;&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>        </span>${<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â Â Â  </span>${<span
 class=SpellE><span class=GramE>item.label</span></span>}<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>      </span>&lt;/<span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â Â Â  </span>&lt;/<span
 class=SpellE>text</span>&gt;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>    </span>`;<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â Â Â  </span>`;<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span>});<o:p></o:p></p>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span>});<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>svg.innerHTML</span></span> = <span class=SpellE>html</span>;<o:p></o:p></p>
 
 <p class=MsoNormal>}<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal>// Desplegable Límites del Modelo<o:p></o:p></p>
+<p class=MsoNormal>// Desplegable LÃ­mites del Modelo<o:p></o:p></p>
 
 <p class=MsoNormal><span class=GramE>document.getElementById</span>('toggle-limits'<span
 class=GramE>).addEventListener</span>('click', <span class=SpellE>function</span>
 () {<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 panel = <span class=SpellE><span class=GramE>document.getElementById</span></span>('<span
 class=SpellE>limits</span>-panel');<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>arrow</span> = <span class=SpellE><span class=GramE>document.getElementById</span></span>('<span
 class=SpellE>limits-arrow</span>');<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE>const</span>
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE>const</span>
 <span class=SpellE>isOpen</span> = <span class=SpellE><span class=GramE>panel.classList.toggle</span></span>('open');<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>this.setAttribute</span></span>('aria-<span class=SpellE>expanded</span>',
 <span class=SpellE>isOpen</span>);<o:p></o:p></p>
 
-<p class=MsoNormal><span style='mso-spacerun:yes'>  </span><span class=SpellE><span
+<p class=MsoNormal><span style='mso-spacerun:yes'>Â  </span><span class=SpellE><span
 class=GramE>arrow.textContent</span></span> = <span class=SpellE><span
 class=GramE>isOpen</span></span><span class=GramE> ?</span> '<span
 style='font-family:"Arial",sans-serif'>&#9650;</span> Ocultar<span class=GramE>'
@@ -3628,7 +3628,7 @@ style='font-family:"Arial",sans-serif'>&#9650;</span> Ocultar<span class=GramE>'
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
-<p class=MsoNormal>// Inicialización<o:p></o:p></p>
+<p class=MsoNormal>// InicializaciÃ³n<o:p></o:p></p>
 
 <p class=MsoNormal><span class=SpellE><span class=GramE>calculateAndRender</span></span><span
 class=GramE>(</span>);<o:p></o:p></p>
